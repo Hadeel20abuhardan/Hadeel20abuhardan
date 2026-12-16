@@ -1,205 +1,117 @@
 
-<!-- TERMINAL HEADER -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:7C3AED&height=160&section=header&text=Hadeel%20Abu%20Hardan&fontSize=40&fontColor=FFFFFF&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,50:C4B5FD,100:8B5CF6&height=220&section=header&text=Hadeel%20Abu%20Hardan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=%24+whoami;%24+Developer+in+Progress;%24+42+Irbid+Student;%24+Science+%7C+Technology+%7C+Creativity"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Developer+in+Progress;42+Irbid+Student;Earth+%26+Environmental+Sciences+Graduate;Code+%2B+Creativity+%2B+Growth"/>
+
+### ☕ Cozy corner for code, creativity, and growth
 
 </div>
 
 ---
 
-## > whoami
+## 🌷 About Me
 
-```python
-class Hadeel:
+Hi, I'm **Hadeel**.  
+I'm a **Software Development student at 42 Irbid** and a **graduate in Earth & Environmental Sciences from Yarmouk University**.  
+I enjoy combining **technology, creativity, and learning** while building projects in programming, design, and problem solving.
 
-    def __init__(self):
-        self.name = "Hadeel Abu Hardan"
-        self.location = "Jordan"
-        self.university = "Yarmouk University"
-        self.degree = "Earth & Environmental Sciences"
-        self.rank = "2nd in graduating class"
-        self.school = "42 Irbid"
+- 🎓 Earth & Environmental Sciences graduate
+- 🏆 Ranked **2nd** in my graduating class
+- 💻 Software development student at **42 Irbid**
+- 🎨 Passionate about **graphic design**
+- 🌍 Interested in **GIS** and environmental topics
+- 🌱 Always learning, always growing
 
-        self.interests = [
-            "Software Development",
-            "Graphic Design",
-            "Artificial Intelligence",
-            "GIS",
-            "Environmental Sciences"
-        ]
+---
 
-        self.learning = True
+## 🧸 Currently Learning
 
-    def motto(self):
-        return "Always learning, always growing."
+- Python development
+- C programming
+- Object-oriented programming
+- Data engineering basics
+- Game development
+- Problem solving and project building
 
-me = Hadeel()
-print(me.motto())
+---
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux,docker,vscode&theme=light" />
+</div>
+
+---
+
+## 💜 What I Work On
+
+### 👩🏻‍💻 Programming
+- Python projects
+- C projects
+- Problem-solving exercises
+- Software development fundamentals
+
+### 🎮 Projects I’ve Built
+- Pac-Man
+- Call Me Maybe
+- Growing Code
+- Discovery Piscine projects
+- Data engineering and Python practice projects
+
+### 🎨 Creativity
+- Graphic design
+- Visual identity ideas
+- Personal portfolio building
+
+---
+
+## 📚 Featured Learning Journey
+
+- **C Programming** — Libft, Printf, GetNextLine, Push_Swap  
+- **Systems & Networking** — Born2beRoot, Net_Practice, Inception  
+- **Python Development** — Growing Code, Code Cultivation, Garden Guardian, FuncMage  
+- **Data & Software** — Data Quest, Data Archivist, Code Nexus, The Codex, DataDeck, The Matrix, Cosmic Data  
+- **Game Development** — A_maze_ing, Pac-Man  
+- **Artificial Intelligence** — Call Me Maybe  
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hadeel20abuhardan&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8B5CF6&text_color=5B5870&icon_color=A78BFA" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hadeel20abuhardan&layout=compact&hide_border=true&bg_color=ffffff&title_color=8B5CF6&text_color=5B5870" />
+</div>
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Hadeel20abuhardan&hide_border=true&background=FFFFFF&ring=A78BFA&fire=C084FC&currStreakLabel=8B5CF6&sideLabels=5B5870&dates=7C7A8A&sideNums=8B5CF6&currStreakNum=8B5CF6" />
+</div>
+
+---
+
+## 🌸 Little Note
+
+```text
+I believe learning is a journey.
+Every project teaches me something new,
+and every step helps me grow.
 ```
 
 ---
 
-## > skills --list
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux,docker,vscode&theme=dark&perline=9"/>
-
-</div>
-
-```yaml
-Languages:
-  - Python
-  - C
-  - HTML
-  - CSS
-
-Tools:
-  - Git
-  - GitHub
-  - Linux
-  - Docker
-  - Docker Compose
-  - VS Code
-  - Pygame
-
-Concepts:
-  - Object-Oriented Programming
-  - Functional Programming
-  - Data Structures
-  - Algorithms
-  - Data Engineering
-  - Data Validation
-  - File Management
-  - Networking
-
-Other Interests:
-  - Graphic Design
-  - Visual Identity
-  - Earth Sciences
-  - Environmental Sciences
-  - GIS
-```
-
----
-
-## > ls ./projects
-
-### C Programming
-
-| Project | Description |
-|:---|:---|
-| Libft | Custom C library |
-| Printf | Formatted output implementation |
-| GetNextLine | Reading files line by line |
-| Push_Swap | Stack-based sorting algorithms |
-
-### Systems & Networking
-
-| Project | Description |
-|:---|:---|
-| Born2beRoot | Linux administration and security |
-| Net_Practice | Networking and subnetting |
-| Inception | Docker-based infrastructure |
-
-### Python Development
-
-| Project | Description |
-|:---|:---|
-| Growing Code | Functional programming |
-| Code Cultivation | Object-oriented garden systems |
-| Garden Guardian | Exception handling and data validation |
-| FuncMage | Higher-order functions and decorators |
-| Discovery Piscine | Python fundamentals |
-
-### Data Engineering & Software Architecture
-
-| Project | Description |
-|:---|:---|
-| Data Quest | Python collections and data processing |
-| Data Archivist | File operations and stream management |
-| Code Nexus | Polymorphism and data pipelines |
-| The Codex | Python packages and imports |
-| DataDeck | Abstract classes and interfaces |
-| The Matrix | Virtual environments and dependencies |
-| Cosmic Data | Pydantic models and validation |
-
-### Game Development
-
-| Project | Description |
-|:---|:---|
-| A_maze_ing | Maze generation and algorithms |
-| Pac-Man | Interactive game using Python and Pygame |
-
-### Artificial Intelligence
-
-| Project | Description |
-|:---|:---|
-| Call Me Maybe | LLM function calling and constrained decoding |
-
----
-
-## > current_focus.py
-
-```python
-current_focus = {
-    "education": "42 Irbid",
-    "development": "Python & Software Engineering",
-    "portfolio": "Building my personal website",
-    "creativity": "Graphic Design",
-    "science": "Earth & Environmental Sciences",
-    "mindset": "Never stop learning"
-}
-
-for key, value in current_focus.items():
-    print(f"{key}: {value}")
-```
-
----
-
-## > github_stats --show
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hadeel20abuhardan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hadeel20abuhardan&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Hadeel20abuhardan&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
-
-</div>
-
----
-
-## > activity --graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hadeel20abuhardan&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## > connect --with-me
+## 🤍 Connect
 
 <div align="center">
 
 <a href="https://github.com/Hadeel20abuhardan">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/GitHub-Hadeel20abuhardan-E9D5FF?style=for-the-badge&logo=github&logoColor=6D28D9&labelColor=F8F4FF" />
 </a>
 
-<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-F3E8FF?style=for-the-badge&logoColor=6D28D9&labelColor=FAF5FF&color=C4B5FD" />
 
-<img src="https://img.shields.io/badge/42-Irbid-161B22?style=for-the-badge&logo=42&logoColor=A78BFA"/>
+<img src="https://img.shields.io/badge/42-Irbid-F5F3FF?style=for-the-badge&labelColor=FAF5FF&color=A78BFA" />
 
 </div>
 
@@ -207,16 +119,8 @@ for key, value in current_focus.items():
 
 <div align="center">
 
-```bash
-hadeel@42irbid:~$ echo "Always learning, always growing."
+### ✨ Always learning, always growing
 
-Always learning, always growing.
-
-hadeel@42irbid:~$ █
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7C3AED&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,50:C4B5FD,100:8B5CF6&height=120&section=footer"/>
 
 </div>
-
-
