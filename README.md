@@ -1,126 +1,88 @@
 
 <div align="center">
+  <img src="assets/banner.png" alt="Cozy pixel art coding room" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,50:C4B5FD,100:8B5CF6&height=220&section=header&text=Hadeel%20Abu%20Hardan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&lines=Developer+in+Progress;42+Irbid+Student;Earth+%26+Environmental+Sciences+Graduate;Code+%2B+Creativity+%2B+Growth"/>
-
-### ☕ Cozy corner for code, creativity, and growth
-
+  <h1>Hadeel Abu Hardan</h1>
+  <h3>Software Development · Science · Design</h3>
+  <p>Turning curiosity into code, and ideas into meaningful experiences.</p>
+  <img src="https://img.shields.io/badge/42-Irbid-9F7AEA?style=flat-square" alt="42 Irbid" />
+  <img src="https://img.shields.io/badge/Jordan-D8B4FE?style=flat-square" alt="Jordan" />
+  <img src="https://img.shields.io/badge/Developer-in%20Progress-7C3AED?style=flat-square" alt="Developer in progress" />
 </div>
 
 ---
 
-## 🌷 About Me
+## 01. A little about me
 
-Hi, I'm **Hadeel**.  
-I'm a **Software Development student at 42 Irbid** and a **graduate in Earth & Environmental Sciences from Yarmouk University**.  
-I enjoy combining **technology, creativity, and learning** while building projects in programming, design, and problem solving.
+<img align="right" width="135" src="assets/cat.png" alt="Pixel art cat resting on books" />
 
-- 🎓 Earth & Environmental Sciences graduate
-- 🏆 Ranked **2nd** in my graduating class
-- 💻 Software development student at **42 Irbid**
-- 🎨 Passionate about **graphic design**
-- 🌍 Interested in **GIS** and environmental topics
-- 🌱 Always learning, always growing
+I'm an Earth & Environmental Sciences graduate from Yarmouk University and a software development student at 42 Irbid. I enjoy building, designing, solving problems, and exploring the connections between science and technology.
+
+**✦ Ranked 2nd in my graduating class.**
+
+<br clear="all" />
 
 ---
 
-## 🧸 Currently Learning
+## 02. My developer toolkit
 
-- Python development
-- C programming
-- Object-oriented programming
-- Data engineering basics
-- Game development
-- Problem solving and project building
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,linux,git,docker,github,html,css,vscode&theme=dark&perline=9" alt="Python, C, Linux, Git, Docker, GitHub, HTML, CSS and VS Code" />
+</p>
 
----
-
-## 🛠️ Languages & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,git,github,linux,docker,vscode&theme=light" />
-</div>
+<p align="center">Python · C · Pygame · Git · Linux · Docker · HTML · CSS</p>
 
 ---
 
-## 💜 What I Work On
+## 03. Selected creations
 
-### 👩🏻‍💻 Programming
-- Python projects
-- C projects
-- Problem-solving exercises
-- Software development fundamentals
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/pacman.png" width="100%" alt="Pixel art maze game illustration" />
+<h3>Pac-Man</h3>
+Interactive maze game featuring dynamic levels, ghosts and power-ups.<br/><sub>Python · Pygame</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/call-me-maybe.png" width="100%" alt="Pixel art AI illustration" />
+<h3>Call Me Maybe</h3>
+AI function calling with constrained decoding and structured JSON outputs.<br/><sub>Python · LLM · Pydantic</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/funcmage.png" width="100%" alt="Pixel art magical library illustration" />
+<h3>FuncMage</h3>
+Exploring higher-order functions, closures and decorators.<br/><sub>Python · Functional Programming</sub>
+</td>
+<td width="50%" valign="top">
+<img src="assets/cosmic-data.png" width="100%" alt="Pixel art cosmic data illustration" />
+<h3>Cosmic Data</h3>
+Data models, custom validation rules and nested structures.<br/><sub>Python · Pydantic</sub>
+</td>
+</tr>
+</table>
 
-### 🎮 Projects I’ve Built
-- Pac-Man
-- Call Me Maybe
-- Growing Code
-- Discovery Piscine projects
-- Data engineering and Python practice projects
-
-### 🎨 Creativity
-- Graphic design
-- Visual identity ideas
-- Personal portfolio building
-
----
-
-## 📚 Featured Learning Journey
-
-- **C Programming** — Libft, Printf, GetNextLine, Push_Swap  
-- **Systems & Networking** — Born2beRoot, Net_Practice, Inception  
-- **Python Development** — Growing Code, Code Cultivation, Garden Guardian, FuncMage  
-- **Data & Software** — Data Quest, Data Archivist, Code Nexus, The Codex, DataDeck, The Matrix, Cosmic Data  
-- **Game Development** — A_maze_ing, Pac-Man  
-- **Artificial Intelligence** — Call Me Maybe  
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hadeel20abuhardan&show_icons=true&hide_border=true&bg_color=ffffff&title_color=8B5CF6&text_color=5B5870&icon_color=A78BFA" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hadeel20abuhardan&layout=compact&hide_border=true&bg_color=ffffff&title_color=8B5CF6&text_color=5B5870" />
-</div>
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Hadeel20abuhardan&hide_border=true&background=FFFFFF&ring=A78BFA&fire=C084FC&currStreakLabel=8B5CF6&sideLabels=5B5870&dates=7C7A8A&sideNums=8B5CF6&currStreakNum=8B5CF6" />
-</div>
+<sub>Project illustrations are decorative; source-code links can be added when repositories are public.</sub>
 
 ---
 
-## 🌸 Little Note
+## 04. My contribution journey
 
-```text
-I believe learning is a journey.
-Every project teaches me something new,
-and every step helps me grow.
-```
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hadeel20abuhardan&bg_color=0D1117&color=D8B4FE&line=A78BFA&point=E9D5FF&area=true&hide_border=true" alt="GitHub contribution activity" width="100%" />
+</p>
 
----
-
-## 🤍 Connect
-
-<div align="center">
-
-<a href="https://github.com/Hadeel20abuhardan">
-  <img src="https://img.shields.io/badge/GitHub-Hadeel20abuhardan-E9D5FF?style=for-the-badge&logo=github&logoColor=6D28D9&labelColor=F8F4FF" />
-</a>
-
-<img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-F3E8FF?style=for-the-badge&logoColor=6D28D9&labelColor=FAF5FF&color=C4B5FD" />
-
-<img src="https://img.shields.io/badge/42-Irbid-F5F3FF?style=for-the-badge&labelColor=FAF5FF&color=A78BFA" />
-
-</div>
+<!-- Add the generated contribution snake here after configuring its workflow. -->
 
 ---
 
 <div align="center">
+  <h3>Let's connect ♡</h3>
+  <a href="https://github.com/Hadeel20abuhardan"><img src="https://img.shields.io/badge/GitHub-30243F?style=for-the-badge&logo=github&logoColor=D8B4FE" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-30243F?style=for-the-badge" alt="Portfolio coming soon" />
+  <!-- Add LinkedIn and professional email links when available. -->
 
-### ✨ Always learning, always growing
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9D5FF,50:C4B5FD,100:8B5CF6&height=120&section=footer"/>
-
+  <p><i>Growing through every line of code.</i></p>
+  <sub>Made with curiosity, creativity & coffee.</sub>
 </div>
