@@ -50,14 +50,14 @@ AI function calling with constrained decoding and structured JSON outputs.<br/><
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/funcmage.png" width="100%" alt="Pixel art magical library illustration" />
-<h3>FuncMage</h3>
-Exploring higher-order functions, closures and decorators.<br/><sub>Python · Functional Programming</sub>
+<img src="assets/a-maze-ing.svg" width="100%" alt="Purple maze illustration" />
+<h3>A_maze_ing</h3>
+Maze generation and visualization through algorithmic problem-solving.<br/><sub>Python · Algorithms · Maze Generation</sub>
 </td>
 <td width="50%" valign="top">
-<img src="assets/cosmic-data.png" width="100%" alt="Pixel art cosmic data illustration" />
-<h3>Cosmic Data</h3>
-Data models, custom validation rules and nested structures.<br/><sub>Python · Pydantic</sub>
+<img src="assets/push-swap.svg" width="100%" alt="Purple stack sorting illustration" />
+<h3>Push_Swap</h3>
+Stack-based sorting focused on minimizing operations.<br/><sub>C · Algorithms · Data Structures</sub>
 </td>
 </tr>
 </table>
