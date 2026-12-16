@@ -75,9 +75,15 @@ Stack-based sorting focused on minimizing operations.<br/><sub>C Â· Algorithms Â
 
 ## 05. My contribution journey
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hadeel20abuhardan&bg_color=0D1117&color=D8B4FE&line=A78BFA&point=E9D5FF&area=true&hide_border=true" alt="GitHub contribution activity" width="100%" />
-</p>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Hadeel20abuhardan/Hadeel20abuhardan/output/github-snake.svg"
+    alt="Purple contribution snake"
+    width="100%"
+  />
+</div>
+
 
 <!-- Add the generated contribution snake here after configuring its workflow. -->
 
