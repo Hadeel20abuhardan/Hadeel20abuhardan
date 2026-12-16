@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="assets/banner.png" alt="Cozy pixel art coding room" width="100%" />
 
@@ -63,11 +62,18 @@ Data models, custom validation rules and nested structures.<br/><sub>Python · P
 </tr>
 </table>
 
-<sub>Project illustrations are decorative; source-code links can be added when repositories are public.</sub>
+<sub>Illustrations represent selected curriculum projects. Source-code links will be added when available.</sub>
 
 ---
 
-## 04. My contribution journey
+## 04. GitHub stats
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Hadeel20abuhardan&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=D8B4FE" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hadeel20abuhardan&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;title_color=D8B4FE" alt="Repository language statistics" />
+</p>
+
+## 05. My contribution journey
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hadeel20abuhardan&bg_color=0D1117&color=D8B4FE&line=A78BFA&point=E9D5FF&area=true&hide_border=true" alt="GitHub contribution activity" width="100%" />
