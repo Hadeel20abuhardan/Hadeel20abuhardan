@@ -60,6 +60,20 @@ Maze generation and visualization through algorithmic problem-solving.<br/><sub>
 Stack-based sorting focused on minimizing operations.<br/><sub>C · Algorithms · Data Structures</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="assets/inception.svg" width="50%"
+alt="Docker infrastructure illustration" />
+
+<h3>Inception</h3>
+
+Containerized infrastructure with interconnected
+services using Docker and Docker Compose.
+<br/>
+
+<sub>Docker · Docker Compose · Linux · System Administration</sub>
+</td>
+</tr>
 </table>
 
 <sub>Illustrations represent selected curriculum projects. Source-code links will be added when available.</sub>
