@@ -62,16 +62,9 @@ Stack-based sorting focused on minimizing operations.<br/><sub>C · Algorithms �
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<img src="assets/inception.svg" width="50%"
-alt="Docker infrastructure illustration" />
-
+<img src="assets/inception.svg" width="50%" alt="Docker infrastructure illustration" />
 <h3>Inception</h3>
-
-Containerized infrastructure with interconnected
-services using Docker and Docker Compose.
-<br/>
-
-<sub>Docker · Docker Compose · Linux · System Administration</sub>
+Containerized infrastructure with interconnected services using Docker and Docker Compose.<br/><sub>Docker · Docker Compose · Linux · System Administration</sub>
 </td>
 </tr>
 </table>
@@ -89,15 +82,9 @@ services using Docker and Docker Compose.
 
 ## 05. My contribution journey
 
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Hadeel20abuhardan/Hadeel20abuhardan/output/github-snake.svg"
-    alt="Purple contribution snake"
-    width="100%"
-  />
-</div>
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hadeel20abuhardan&bg_color=0D1117&color=D8B4FE&line=A78BFA&point=E9D5FF&area=true&hide_border=true" alt="GitHub contribution activity" width="100%" />
+</p>
 
 <!-- Add the generated contribution snake here after configuring its workflow. -->
 
